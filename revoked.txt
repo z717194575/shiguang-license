@@ -1,3 +1,2 @@
 # 吊销列表
 # 每行一个 hash，由 revoke_online.py 生成
-FACEBEEF00000000000000000000000000000000000000000000000000000000  # regression-test
